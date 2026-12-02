@@ -1,0 +1,8 @@
+﻿dbt-core~=1.12
+dbt-sqlserver~=1.12
+pandas
+numpy
+faker
+pyodbc>=5.2.0
+sqlalchemy
+python-dotenv
