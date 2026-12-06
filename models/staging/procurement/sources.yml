@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: procurement_raw
+    database: sqldb-procurement-dev
+    schema: raw
+    tables:
+      - name: suppliers
+      - name: cost_centers
+      - name: purchase_orders
+      - name: purchase_order_items
